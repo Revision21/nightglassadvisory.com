@@ -47,7 +47,8 @@ NODE_VERSION = "20"
   force = true
 
 # Signal vs. Noise "full edition" link (Mike 2026-10-18: no more echocyber.io in copy).
-# 302 on purpose: when Beehiiv moves to signal.nightglassadvisory.com, only this target changes.
+# 302 on purpose: nightglass.beehiiv.com is the permanent address on the free plan (a custom
+# domain needs paid Beehiiv). If that ever changes, only this target changes.
 [[redirects]]
   from = "/newsletter"
   to = "https://nightglass.beehiiv.com"
