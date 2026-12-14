@@ -56,13 +56,13 @@
                 {{-- minimal: true (e.g. /talk) drops the nav and the "Book a call" button, which points at the wrong door. --}}
                 @unless ($page->minimal)
                 <div class="flex items-center gap-x-4 sm:gap-x-8">
-                    <nav class="hidden items-center gap-x-8 md:flex" aria-label="Main">
+                    <nav class="hidden items-center gap-x-8 lg:flex" aria-label="Main">
                         @foreach ($nav as $item)
                             <a href="{{ $item['href'] }}" class="st-display text-xs font-semibold tracking-[0.14em] text-st-ink uppercase decoration-st-gold decoration-2 underline-offset-[6px] transition hover:underline">{{ $item['label'] }}</a>
                         @endforeach
                     </nav>
                     <a href="{{ $page->bookingUrl }}" class="inline-flex rounded-full bg-st-ink px-3 py-1.5 text-sm font-semibold whitespace-nowrap text-st-page transition hover:bg-st-panel-2 sm:px-4"><span class="relative top-px">Book a call</span></a>
-                    <div class="relative md:hidden">
+                    <div class="relative lg:hidden">
                         <button type="button" command="--toggle" commandfor="st-menu" aria-label="Toggle navigation" class="-m-2.5 rounded-full p-2.5 transition hover:bg-st-ink/10">
                             <svg viewBox="0 0 24 24" aria-hidden="true" class="h-6 w-6 fill-st-ink"><path d="M2 6h20v2H2zM2 16h20v2H2z" /></svg>
                         </button>
