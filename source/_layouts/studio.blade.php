@@ -53,7 +53,7 @@
                     <img src="/assets/brand/nightglass-mark-header.svg" alt="" class="h-8 w-8 sm:h-9 sm:w-9">
                     <span class="flex flex-col">
                         <span class="st-wordmark text-[1.2rem] text-st-ink uppercase sm:text-[1.45rem]">Night<span class="text-st-gold-ink">glass</span></span>
-                        <span class="st-wordmark-sub mt-1.5 hidden text-[0.56rem] text-st-ink uppercase sm:flex"><span>Advisory</span></span>
+                        <span class="st-wordmark-sub mt-1.5 text-[0.56rem] text-st-ink uppercase"><span>Advisory</span></span>
                     </span>
                 </a>
                 {{-- minimal: true (e.g. /talk) drops the nav and the "Book a call" button, which points at the wrong door. --}}
