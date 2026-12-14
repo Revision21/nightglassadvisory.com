@@ -51,10 +51,7 @@
             <div class="flex items-center justify-between">
                 <a href="{{ $home ?: '/' }}" aria-label="Nightglass Advisory, home" class="flex items-center gap-x-2.5 sm:gap-x-3">
                     <img src="/assets/brand/nightglass-mark-header.svg" alt="" class="h-8 w-8 sm:h-9 sm:w-9">
-                    <span class="flex flex-col">
-                        <span class="st-wordmark text-[1.2rem] text-st-ink uppercase sm:text-[1.45rem]">Night<span class="text-st-gold-ink">glass</span></span>
-                        <span class="st-wordmark-sub mt-1.5 text-[0.56rem] text-st-ink uppercase"><span>Advisory</span></span>
-                    </span>
+                    <span class="st-wordmark text-[1.2rem] text-st-ink uppercase sm:text-[1.3rem]">Night<span class="text-st-gold-ink">glass</span><span class="st-wordmark-adv hidden sm:inline"> Advisory</span></span>
                 </a>
                 {{-- minimal: true (e.g. /talk) drops the nav and the "Book a call" button, which points at the wrong door. --}}
                 @unless ($page->minimal)
@@ -91,10 +88,7 @@
         <div class="st-border flex flex-col items-start justify-between gap-6 pt-12 sm:flex-row sm:items-center">
             <a href="{{ $home ?: '/' }}" class="flex items-center gap-x-3">
                 <img src="/assets/brand/nightglass-mark-header.svg" alt="" class="h-8 w-8">
-                <span class="flex flex-col">
-                    <span class="st-wordmark text-[1.3rem] text-st-ink uppercase">Night<span class="text-st-gold-ink">glass</span></span>
-                    <span class="st-wordmark-sub mt-1.5 text-[0.56rem] text-st-ink uppercase"><span>Advisory</span></span>
-                </span>
+                <span class="st-wordmark text-[1.2rem] text-st-ink uppercase">Night<span class="text-st-gold-ink">glass</span><span class="st-wordmark-adv"> Advisory</span></span>
             </a>
             <nav class="flex gap-x-6 text-sm font-semibold text-st-ink" aria-label="Footer">
                 @unless ($page->minimal)

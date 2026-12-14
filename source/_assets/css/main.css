@@ -278,6 +278,8 @@
     font-weight: 700; letter-spacing: 0.42em; line-height: 1;
 }
 .st-wordmark-sub > span { padding-left: 0.42em; }
+/* Wide (one-line) lockup: ADVISORY same size, a touch lighter. The stacked lockup (.st-wordmark-sub) is for square spaces: card back, avatars, social images. */
+.st-wordmark-adv { font-weight: 700; color: var(--color-st-text); }
 .st-wordmark-sub::before, .st-wordmark-sub::after { content: ''; flex: 1; height: 1px; background: var(--color-st-gold); opacity: 0.7; }
 @theme inline {
     --color-st-page: #ffffff;     /* white page; cream moved to accents (Mike: cream was clobbering) */
