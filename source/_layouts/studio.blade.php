@@ -51,7 +51,7 @@
             <div class="flex items-center justify-between">
                 <a href="{{ $home ?: '/' }}" aria-label="Nightglass Advisory, home" class="flex items-center gap-x-2.5 sm:gap-x-3">
                     <img src="/assets/brand/nightglass-mark-header.svg" alt="" class="h-8 w-8 sm:h-9 sm:w-9">
-                    <span class="st-wordmark whitespace-nowrap text-[1.2rem] text-st-ink uppercase sm:text-[1.3rem]">Night<span class="text-st-gold-ink">glass</span><span class="st-wordmark-adv hidden lg:inline"> Advisory</span></span>
+                    <span class="st-wordmark whitespace-nowrap text-[1.2rem] text-st-ink uppercase sm:text-[1.3rem]">Night<span class="text-st-gold-ink">glass</span><span class="st-wordmark-adv hidden xl:inline"> Advisory</span></span>
                 </a>
                 {{-- minimal: true (e.g. /talk) drops the nav and the "Book a call" button, which points at the wrong door. --}}
                 @unless ($page->minimal)
