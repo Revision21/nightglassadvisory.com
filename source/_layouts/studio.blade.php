@@ -37,6 +37,7 @@
     <meta name="robots" content="noindex, nofollow">
     @endif
     <link rel="preload" href="/assets/fonts/Mona-Sans.var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/CormorantGaramond-700-latin.woff2" as="font" type="font/woff2" crossorigin>
     @include('_partials.schema')
     @viteRefresh()
     <link rel="stylesheet" href="{{ vite('source/_assets/css/main.css') }}">
@@ -50,18 +51,18 @@
             <div class="flex items-center justify-between">
                 <a href="{{ $home ?: '/' }}" aria-label="Nightglass Advisory, home" class="flex items-center gap-x-2.5 sm:gap-x-3">
                     <img src="/assets/brand/nightglass-mark-header.svg" alt="" class="h-8 w-8 sm:h-9 sm:w-9">
-                    <span class="st-display text-[0.95rem] font-semibold tracking-[0.12em] text-st-ink uppercase sm:text-lg sm:tracking-[0.18em]">Night<span class="text-st-gold-ink">glass</span></span>
+                    <span class="st-wordmark whitespace-nowrap text-[1.2rem] text-st-ink uppercase sm:text-[1.3rem]">Night<span class="text-st-gold-ink">glass</span><span class="st-wordmark-adv hidden xl:inline"> Advisory</span></span>
                 </a>
                 {{-- minimal: true (e.g. /talk) drops the nav and the "Book a call" button, which points at the wrong door. --}}
                 @unless ($page->minimal)
                 <div class="flex items-center gap-x-4 sm:gap-x-8">
-                    <nav class="hidden items-center gap-x-8 md:flex" aria-label="Main">
+                    <nav class="hidden items-center gap-x-8 lg:flex" aria-label="Main">
                         @foreach ($nav as $item)
                             <a href="{{ $item['href'] }}" class="st-display text-xs font-semibold tracking-[0.14em] text-st-ink uppercase decoration-st-gold decoration-2 underline-offset-[6px] transition hover:underline">{{ $item['label'] }}</a>
                         @endforeach
                     </nav>
                     <a href="{{ $page->bookingUrl }}" class="inline-flex rounded-full bg-st-ink px-3 py-1.5 text-sm font-semibold whitespace-nowrap text-st-page transition hover:bg-st-panel-2 sm:px-4"><span class="relative top-px">Book a call</span></a>
-                    <div class="relative md:hidden">
+                    <div class="relative lg:hidden">
                         <button type="button" command="--toggle" commandfor="st-menu" aria-label="Toggle navigation" class="-m-2.5 rounded-full p-2.5 transition hover:bg-st-ink/10">
                             <svg viewBox="0 0 24 24" aria-hidden="true" class="h-6 w-6 fill-st-ink"><path d="M2 6h20v2H2zM2 16h20v2H2z" /></svg>
                         </button>
@@ -87,7 +88,7 @@
         <div class="st-border flex flex-col items-start justify-between gap-6 pt-12 sm:flex-row sm:items-center">
             <a href="{{ $home ?: '/' }}" class="flex items-center gap-x-3">
                 <img src="/assets/brand/nightglass-mark-header.svg" alt="" class="h-8 w-8">
-                <span class="st-display text-base font-semibold tracking-[0.18em] text-st-ink uppercase">Night<span class="text-st-gold-ink">glass</span> Advisory</span>
+                <span class="st-wordmark whitespace-nowrap text-[1.2rem] text-st-ink uppercase">Night<span class="text-st-gold-ink">glass</span><span class="st-wordmark-adv"> Advisory</span></span>
             </a>
             <nav class="flex gap-x-6 text-sm font-semibold text-st-ink" aria-label="Footer">
                 @unless ($page->minimal)

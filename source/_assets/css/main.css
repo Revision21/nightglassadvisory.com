@@ -255,6 +255,32 @@
     font-stretch: 75% 125%;
     src: url('/assets/fonts/Mona-Sans.var.woff2') format('woff2');
 }
+/* Wordmark face (2026-12-14 logo uplift): Cormorant Garamond, OFL, self-hosted.
+ * Used ONLY for the NIGHTGLASS / ADVISORY lockup; Mona Sans stays for everything else.
+ * Heavy weights only: 500 and lighter break up at small sizes. */
+@font-face {
+    font-family: 'Cormorant Garamond';
+    font-weight: 700;
+    font-display: swap;
+    font-style: normal;
+    src: url('/assets/fonts/CormorantGaramond-700-latin.woff2') format('woff2');
+}
+.st-wordmark {
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    line-height: 1;
+}
+/* ADVISORY: small, widely spaced, between two gold hairlines. padding-left offsets the trailing letter-space so it centres. */
+.st-wordmark-sub {
+    display: flex; align-items: center; gap: 0.5em;
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    font-weight: 700; letter-spacing: 0.42em; line-height: 1;
+}
+.st-wordmark-sub > span { padding-left: 0.42em; }
+/* Wide (one-line) lockup: ADVISORY same size, a touch lighter. The stacked lockup (.st-wordmark-sub) is for square spaces: card back, avatars, social images. */
+.st-wordmark-adv { font-weight: 700; color: var(--color-st-text); }
+.st-wordmark-sub::before, .st-wordmark-sub::after { content: ''; flex: 1; height: 1px; background: var(--color-st-gold); opacity: 0.7; }
 @theme inline {
     --color-st-page: #ffffff;     /* white page; cream moved to accents (Mike: cream was clobbering) */
     --color-st-wash: #f7f6f2;     /* P7 cream as the wash (neutral-50) */
