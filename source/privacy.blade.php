@@ -7,9 +7,8 @@ description: What Nightglass Advisory collects when you subscribe, book a call o
 {{--
     Privacy page (review #11b, drafted by Jane 2026-10-12; Mike to approve; attorney-hour item, not a launch blocker).
     Written to match what the site ACTUALLY does. When something changes, change this page in the same commit:
-      - Turnstile turned on (BR #240): add the Cloudflare spam-protection line (marked below).
       - Analytics: the line renders automatically when config 'cfAnalyticsToken' is set.
-      - Legal entity: DBA/rename not filed yet (migration plan step 5). Then name "Revision21, LLC d/b/a Nightglass Advisory".
+      - Legal entity: Revision21, LLC d/b/a Nightglass Advisory (d/b/a recorded 2026-11-24).
 --}}
 @php
     $h2 = 'st-display mt-16 text-2xl font-semibold tracking-tight text-st-ink first:mt-0';
@@ -23,7 +22,7 @@ description: What Nightglass Advisory collects when you subscribe, book a call o
             <span class="st-display st-eyebrow mb-6 block text-base font-semibold text-st-gold-ink">Privacy</span>
             <h1 class="st-display text-5xl font-medium tracking-tight text-balance text-st-ink sm:text-6xl">Short version: very little, and never sold.</h1>
             <p class="mt-6 text-xl text-st-text">This site collects only what you give it: your email if you subscribe, and your details if you book a call. No ad tracking, no data brokers, no selling your information. Here&rsquo;s the longer version.</p>
-            <p class="mt-4 text-sm text-st-muted">Last updated October 2026.</p>
+            <p class="mt-4 text-sm text-st-muted">Last updated December 2026. Nightglass Advisory is a d/b/a of Revision21, LLC, which runs this site.</p>
         </div>
 
         <div class="st-border mt-16 max-w-3xl pt-12">
@@ -47,7 +46,7 @@ description: What Nightglass Advisory collects when you subscribe, book a call o
                 </li>
                 <li class="{{ $li }}">
                     @include('_partials.icon', ['name' => 'shield-check', 'class' => 'mt-0.5 h-6 w-6 flex-none text-st-gold-ink'])
-                    <span><strong class="font-semibold text-st-ink">To keep out spam:</strong> when you submit the newsletter form, your IP address is checked against a short rate limit and then discarded. It&rsquo;s only written to a log when a submission looks automated. The worksheet form runs an invisible Cloudflare check that you&rsquo;re a person, not a bot.</span>
+                    <span><strong class="font-semibold text-st-ink">To keep out spam:</strong> when you submit the newsletter form, your IP address is checked against a short rate limit and then discarded. It&rsquo;s only written to a log when a submission looks automated. The newsletter and worksheet forms also run a Cloudflare check that you&rsquo;re a person, not a bot.</span>
                 </li>
             </ul>
 
@@ -58,7 +57,7 @@ description: What Nightglass Advisory collects when you subscribe, book a call o
                 <li><strong class="font-semibold text-st-ink">HighLevel</strong> runs the booking calendar and the worksheet form, sends the worksheet email, and keeps booking and follow-up records. The calendar and the form may set their own cookies when you use them.</li>
                 <li><strong class="font-semibold text-st-ink">Google Workspace</strong> handles email and calendar invites.</li>
                 <li><strong class="font-semibold text-st-ink">Netlify</strong> hosts the site and the newsletter form, and keeps standard server logs.</li>
-                {{-- ADD when Turnstile is on (BR #240): <li><strong>Cloudflare</strong> checks that newsletter sign-ups come from a person, not a bot.</li> --}}
+                <li><strong class="font-semibold text-st-ink">Cloudflare</strong> checks that newsletter and worksheet sign-ups come from a person, not a bot.</li>
                 @if ($page->cfAnalyticsToken)
                     <li><strong class="font-semibold text-st-ink">Cloudflare Web Analytics</strong> counts page visits without cookies and without following you across other sites.</li>
                 @endif
