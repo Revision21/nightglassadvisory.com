@@ -85,7 +85,7 @@
     </main>
 
     <footer class="mx-auto mt-24 w-full max-w-7xl px-6 pb-16 sm:mt-32 lg:mt-40 lg:px-8">
-        <div class="st-border flex flex-col items-start justify-between gap-6 pt-12 sm:flex-row sm:items-center">
+        <div class="st-border flex flex-col items-start justify-between gap-6 pt-12 lg:flex-row lg:items-center">
             <a href="{{ $home ?: '/' }}" class="flex items-center gap-x-3">
                 <img src="/assets/brand/nightglass-mark-header.svg" alt="" class="h-8 w-8">
                 <span class="st-wordmark whitespace-nowrap text-[1.2rem] text-st-ink uppercase">Night<span class="text-st-gold-ink">glass</span><span class="st-wordmark-adv"> Advisory</span></span>
@@ -97,8 +97,7 @@
                 <a href="{{ $page->linkedin }}" class="hover:text-st-gold-ink">LinkedIn</a>
                 <a href="/privacy" class="hover:text-st-gold-ink">Privacy</a>
             </nav>
-            {{-- DECISION (Mike): legal line. DBA/rename isn't filed until build step 5. --}}
-            <p class="text-sm text-st-text">&copy; {{ date('Y') }} Nightglass Advisory. Raleigh, North Carolina.</p>
+            <p class="text-sm text-st-text">&copy; {{ date('Y') }} Nightglass Advisory. Raleigh, North Carolina.<br>Nightglass Advisory is a d/b/a of Revision21, LLC.</p>
         </div>
     </footer>
 
