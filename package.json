@@ -16,7 +16,7 @@
         "postcss": "^8.5.15",
         "postcss-import": "^14.0.2",
         "tailwindcss": "^4.2.2",
-        "vite": "^6.0.0"
+        "vite": "^6.4.6"
     },
     "dependencies": {
         "@tailwindplus/elements": "^1.0.0",
